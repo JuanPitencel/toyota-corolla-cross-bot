@@ -1,12 +1,18 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import React from 'react';
+import { Header } from '@/components/Header';
+import { ChatInterface } from '@/components/ChatInterface';
 
 const Index = () => {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-background">
-      <div className="text-center">
-        <h1 className="mb-4 text-4xl font-bold">Welcome to Your Blank App</h1>
-        <p className="text-xl text-muted-foreground">Start building your amazing project here!</p>
-      </div>
+    <div className="min-h-screen bg-background">
+      <Header />
+      <main className="max-w-6xl mx-auto h-[calc(100vh-200px)]">
+        <div className="p-4 h-full">
+          <div className="bg-card rounded-xl shadow-[var(--shadow-float)] h-full overflow-hidden">
+            <ChatInterface />
+          </div>
+        </div>
+      </main>
     </div>
   );
 };
