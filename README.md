@@ -125,12 +125,13 @@ const quickActions = [
 │       ragquery-server               │
 └─────────────────┬───────────────────┘
                   │
-        ┌─────────┴─────────┐
-        ▼                   ▼
-┌──────────────┐    ┌──────────────┐
-│ Qdrant Cloud │    │  Groq API    │
-│  (vectors)   │    │   (LLM)      │
-└──────────────┘    └──────────────┘
+        ┌─────────┼─────────┐
+        ▼         ▼         ▼
+┌────────────┐ ┌────────┐ ┌────────────┐
+│   Qdrant   │ │  Groq  │ │HuggingFace │
+│   Cloud    │ │  API   │ │ Inference  │
+│ (vectors)  │ │ (LLM)  │ │(embeddings)│
+└────────────┘ └────────┘ └────────────┘
 ```
 
 ## 🤝 Related Projects
