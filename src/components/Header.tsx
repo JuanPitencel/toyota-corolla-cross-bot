@@ -1,21 +1,21 @@
 import React from 'react';
-import { Car, FileText } from 'lucide-react';
-import toyotaHero from '@/assets/toyota-corolla-hero.jpg';
+import { FileText } from 'lucide-react';
+import toyotaHero from '@/assets/toyotaCorollaCrossHero.png';
 
 export const Header: React.FC = () => {
   return (
     <header className="bg-card border-b border-border shadow-[var(--shadow-card)]">
       <div className="max-w-6xl mx-auto px-4 py-6">
-        <div className="flex items-center justify-between">
-          <div className="flex items-center space-x-4">
-            <div className="flex items-center space-x-2">
-              <div className="w-10 h-10 rounded-xl bg-gradient-primary flex items-center justify-center shadow-[var(--shadow-chat)]">
-                <Car className="w-5 h-5 text-primary-foreground" />
-              </div>
-              <div>
-                <h1 className="text-xl font-bold text-foreground">Toyota Assistant</h1>
-                <p className="text-sm text-muted-foreground">Corolla Cross Hybrid Manual</p>
-              </div>
+        <div className="flex items-center justify-center md:justify-between">
+          <div className="flex flex-col md:flex-row items-center md:space-x-2">
+            <img 
+              src="https://www.toyota.com.ar/images/logos/logo-toyota.svg" 
+              alt="Toyota Logo" 
+              className="w-10 h-10 mb-2 md:mb-0"
+            />
+            <div className="text-center md:text-left">
+              <h1 className="text-xl font-bold text-foreground">Toyota Assistant</h1>
+              <p className="text-sm text-muted-foreground">Corolla Cross Hybrid Manual</p>
             </div>
           </div>
           
@@ -27,7 +27,7 @@ export const Header: React.FC = () => {
         
         {/* Hero Section */}
         <div className="mt-6 grid md:grid-cols-2 gap-6 items-center">
-          <div>
+          <div className="text-center md:text-left">
             <h2 className="text-2xl font-bold text-foreground mb-2">
               Get instant help with your vehicle
             </h2>
